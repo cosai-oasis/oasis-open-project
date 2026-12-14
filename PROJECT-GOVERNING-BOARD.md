@@ -11,20 +11,20 @@ For information on joining sponsoring these projects or joining the governing bo
 * Alex Polyakov, Adversa AI	
 * Iftach Orr, Alice (f/k/a ActiveFence)
 * Matt Saner, Amazon
-* Jason Clinton, Anthropic
+* David LaBianca, Anthropic
 * Yisroel Mirsky (Ben-Gurion University)
 * Omar Santos, Cisco
 * Prutha Parikh, Cohere
 *	Anand Salodkar, CompFly AI
-*	Dan	Carroll, Cranium
+*	Mike Tan Cranium
 * Vineet Kumar, CyberPeace
 * Art Ehuan, Duke University
 * Sarah	Liang, EY
 * Dr. Konstantin Böttinger, Fraunhofer AISEC
 * Ariana Fowler, EQTY Lab
 * Vincent Gebes, GenLab
-* David LaBianca, Google (Co-Chair)
-* Nidhi Aggarwal, HackerOne
+* Amanda Walker, Google 
+* Stacy Leidwinger, HackerOne
 * Pushpak Pujari, Harden
 * Joshua McKibben, Harvey AI
 * Jian Wang, Huawei
@@ -34,7 +34,6 @@ For information on joining sponsoring these projects or joining the governing bo
 * Sharath Rajasekar, Highflame (f/k/a) Javelin
 * Hugo Smith, JanitorAI
 * Robert Michel, Lenovo
-* Scott	Bratsman, Meta Platforms
 * Nicholas Butts, Microsoft
 * Daniel Rohrer, NVIDIA
 * Nick Hamilton, OpenAI
@@ -48,7 +47,7 @@ For information on joining sponsoring these projects or joining the governing bo
 * Manoj Parmar, SOAISEC (Sovereign AISecurity) Labs
 * Dan Lionis, Technical University of Munich (TUM)
 * Ryan Cosgrove, Thomson Reuters
-* David Girard, Trend AI
+* Dalton House, Trend AI
 * Alex Knol, TuxCare
 * Manish Garg, VE3
 * Kayla Underkoffler, Zenity
