@@ -12,7 +12,6 @@ The following members constitute the TSC (in alphabetical order by first name):
 * JR Rao (IBM) – Co-Chair
 * Jodi Middleton (NVIDIA) - Co_Chair
 * Karttik Panda (OpenAI) – Co-Chair
-* Klaudia Krawiecka (Meta Platforms)
 * Omar Santos (Cisco)
 * Peng Ning (Google)
 * Raghuram Yeluri (Intel)
