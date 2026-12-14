@@ -37,7 +37,6 @@ Starred (&bigstar;) organizations have taken the additional step of signing the 
 * [Irregular (Pattern Labs Tech)](https://www.irregular.com/)
 * [JanitorAI, Inc](https://janitorai.com/safety) &bigstar;
 * [Lenovo](https://www.lenovo.com/) &bigstar;
-* [Meta](https://www.meta.com/) &bigstar; &bigtriangledown;
 * [Nebari](https://www.nebari.ai/) &bigstar;
 * [Operant AI](https://www.operant.ai/) &bigstar;
 * [Pretxt](https://pretxt.ai/) &bigstar;
