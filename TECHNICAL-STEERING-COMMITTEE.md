@@ -10,7 +10,6 @@ The following members constitute the TSC (in alphabetical order by first name):
 * David Pierce (Paypal)
 * Debadatta Mishra (EY)
 * JR Rao (IBM) – Co-Chair
-* Jason Garman (Amazon) - Co-Chair
 * Jodi Middleton (NVIDIA) - Co_Chair
 * Karttik Panda (OpenAI) – Co-Chair
 * Klaudia Krawiecka (Meta Platforms)
